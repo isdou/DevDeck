@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="26" y1="26" x2="230" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="64" y1="64" x2="192" y2="192" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#93C5FD"/>
+      <stop offset="100%" stop-color="#E0E7FF"/>
+    </linearGradient>
+  </defs>
+  <!-- 10% safe padding baked in (26px inset on 256x256 canvas) -->
+  <rect x="26" y="26" width="204" height="204" rx="48" fill="url(#bg)"/>
+  <!-- Council convergence triangle -->
+  <path d="M128 76 L176 164 L80 164 Z" stroke="url(#ring)" stroke-width="10" stroke-linejoin="round" fill="none" opacity="0.9"/>
+  <!-- Center synthesis core -->
+  <circle cx="128" cy="136" r="14" fill="#FFFFFF"/>
+  <!-- Three independent expert nodes -->
+  <circle cx="128" cy="76" r="16" fill="#FFFFFF"/>
+  <circle cx="176" cy="164" r="16" fill="#93C5FD"/>
+  <circle cx="80" cy="164" r="16" fill="#C4B5FD"/>
+</svg>

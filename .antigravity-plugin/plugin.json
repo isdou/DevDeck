@@ -1,0 +1,28 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "codeck",
+  "displayName": "Codeck",
+  "version": "0.4.5",
+  "description": "Run blind multi-model councils and adversarial code reviews across local AI CLIs, surface disagreements, and archive redacted project decisions.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Run a blind adversarial review of the current git diff with two independent models and surface disagreements",
+    "Convene a multi-model council to challenge this architecture design and list blocking risks",
+    "Search our curated Codeck decision archive for reusable prior reviews in this repo"
+  ],
+  "author": {
+    "name": "isdou",
+    "url": "https://isdou.site"
+  },
+  "homepage": "https://github.com/isdou/codeck#readme",
+  "repository": "https://github.com/isdou/codeck",
+  "license": "MIT",
+  "keywords": [
+    "code-review",
+    "multi-model",
+    "adversarial-review",
+    "council",
+    "mcp",
+    "decision-archive"
+  ]
+}
